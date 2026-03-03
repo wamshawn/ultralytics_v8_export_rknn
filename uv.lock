@@ -849,7 +849,8 @@ wheels = [
 
 [[package]]
 name = "ultralytics"
-source = { directory = "../ultralytics_yolov8" }
+version = "8.2.82+rknn"
+source = { path = "wheels/ultralytics-8.2.82+rknn-py3-none-any.whl" }
 dependencies = [
     { name = "matplotlib" },
     { name = "numpy" },
@@ -866,6 +867,9 @@ dependencies = [
     { name = "torchvision" },
     { name = "tqdm" },
     { name = "ultralytics-thop" },
+]
+wheels = [
+    { filename = "ultralytics-8.2.82+rknn-py3-none-any.whl", hash = "sha256:0d5e9dbe31d424c8dff4f21deaf99f663dde48b5bd399d659819a252b7159436" },
 ]
 
 [package.metadata]
@@ -954,7 +958,7 @@ requires-dist = [
     { name = "onnxslim", specifier = ">=0.1.82" },
     { name = "rknn-toolkit2", path = "wheels/rknn_toolkit2-2.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl" },
     { name = "setuptools", specifier = "==66.1.1" },
-    { name = "ultralytics", directory = "../ultralytics_yolov8" },
+    { name = "ultralytics", path = "wheels/ultralytics-8.2.82+rknn-py3-none-any.whl" },
 ]
 
 [[package]]

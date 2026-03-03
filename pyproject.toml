@@ -5,8 +5,8 @@ description = "ultralytics export yolovn to rknn."
 readme = "README.md"
 requires-python = "==3.12.3"
 dependencies = [
-    "rknn-toolkit2",
-    "ultralytics",
+    "rknn-toolkit2==2.3.2",
+    "ultralytics==8.2.82+rknn",
     "setuptools==66.1.1",
     "click>=8.3.1",
     "onnx==1.18.0",
@@ -24,5 +24,5 @@ requires = ["uv_build>=0.7.4,<0.8.0"]
 build-backend = "uv_build"
 
 [tool.uv.sources]
-ultralytics = { path = "../ultralytics_yolov8" }
+ultralytics = { path = "wheels/ultralytics-8.2.82+rknn-py3-none-any.whl" }
 rknn-toolkit2 = { path = "wheels/rknn_toolkit2-2.3.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl" }

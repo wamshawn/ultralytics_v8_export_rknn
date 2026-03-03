@@ -28,10 +28,11 @@ uv sync
 
 Build and install whl file.
 ```shell
+rm -fr ./dist/*
 
 uv build
 
-pipx install --force ./dist/ultralytics_v8_export_rknn-0.1.0-py3-none-any.whl
+pipx install --pip-args "--find-links ./wheels" --force ./dist/ultralytics_v8_export_rknn-0.1.0-py3-none-any.whl
 
 rm -fr ./dist/*
 ```
